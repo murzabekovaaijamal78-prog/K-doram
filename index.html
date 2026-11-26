@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K-DRAMA: ЗА ГРАНЬЮ ПРАВДЫ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="nav">
+  <a class="logo" href="#home">K-DRAMA | ЗА ГРАНЬЮ ПРАВДЫ</a>
+  <nav id="menu">
+    <a href="#home">Главная</a><a href="#school">Школьные тайны</a><a href="#detective">Детективы</a>
+    <a href="#agent">Тайные агенты</a><a href="#psycho">Психологические триллеры</a><a href="#about">О проекте</a>
+  </nav>
+  <button id="searchBtn" aria-label="Поиск">⌕</button>
+  <button id="burger" aria-label="Меню">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="rain"></div>
+  <div class="hero-in">
+    <h1>НЕ ВСЯ ПРАВДА ВИДНА С ПЕРВОГО ВЗГЛЯДА</h1>
+    <p>Школьные тайны. Секретные операции. Преступления, которые невозможно забыть. Добро пожаловать в мир корейских дорам, где каждый скрывает свою правду.</p>
+    <div class="btns"><a class="btn" href="#catalog">Исследовать дорамы</a><a class="btn ghost" href="#quiz">Найти свою историю</a></div>
+    <ul class="stats"><li>100% напряжения</li><li>0% скуки</li><li>Только тайны, расследования и правда</li></ul>
+  </div>
+</section>
+
+<section id="catalog" class="wrap">
+  <h2>Каталог дел</h2>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Название или жанр…">
+    <select id="sort"><option value="">Сортировка</option><option value="new">Сначала новые</option><option value="old">Сначала старые</option></select>
+    <select id="tens"><option value="0">Любое напряжение</option><option value="3">от 3</option><option value="4">от 4</option><option value="5">только 5</option></select>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="empty" hidden>Дело пока не раскрыто. Попробуй изменить запрос.</div>
+</section>
+
+<section id="school" class="wrap sec"><h2>ШКОЛА, ГДЕ КАЖДЫЙ СЕКРЕТ МОЖЕТ СТАТЬ ОПАСНЫМ</h2><p class="lead">За школьными стенами скрываются тайные группировки, несправедливость, загадочные происшествия и истории, которые никто не хочет раскрывать.</p><div class="grid" data-cat="school"></div></section>
+<section id="detective" class="wrap sec"><h2>У КАЖДОГО ПРЕСТУПЛЕНИЯ ЕСТЬ СВОЯ ИСТОРИЯ</h2><p class="lead">Исчезновения, убийства, ложные обвинения и загадочные преступления. Иногда правда оказывается страшнее любой выдумки.</p><div class="grid" data-cat="detective"></div></section>
+<section id="agent" class="wrap sec"><h2>ИХ ЛИЦА ИЗВЕСТНЫ. ИХ НАСТОЯЩИЕ ИМЕНА — НЕТ</h2><p class="lead">Операции под прикрытием, секретные организации, двойная жизнь и опасные задания. Здесь никто не может доверять даже собственным союзникам.</p><div class="grid" data-cat="agent"></div></section>
+<section id="psycho" class="wrap sec"><h2>САМЫЙ ОПАСНЫЙ ВРАГ — ТОТ, КОТОРОГО ТЫ НЕ ВИДИШЬ</h2><p class="lead">Психологические игры, манипуляции, человеческая природа и моральный выбор.</p><div class="grid" data-cat="psycho"></div></section>
+
+<section id="mine" class="wrap sec"><h2>Мои дорамы <span id="count">0</span></h2><div class="grid" id="favGrid"></div><p id="favEmpty" class="lead">Пока пусто. Нажми ♡ на карточке.</p></section>
+
+<section id="board" class="wrap sec">
+  <h2>СОБЕРИ УЛИКИ. НАЙДИ ПРАВДУ</h2>
+  <div class="wall" id="wall"></div>
+  <button class="btn" id="caseBtn">Начать расследование</button>
+  <div id="caseBox" class="glass" hidden></div>
+</section>
+
+<section id="quiz" class="wrap sec">
+  <h2>КАКАЯ ДОРАМА ПОДХОДИТ ТВОЕМУ ХАРАКТЕРУ?</h2>
+  <div id="quizBox" class="glass"></div>
+</section>
+
+<section id="about" class="wrap sec">
+  <h2>ПОЧЕМУ МЫ ВЫБИРАЕМ ИСТОРИИ О ПРАВДЕ?</h2>
+  <p class="lead">Корейские дорамы способны рассказывать о сложных социальных проблемах, школьной несправедливости, преступлениях и человеческой природе. Этот проект создан для тех, кто ищет в сериалах не только эмоции, но и глубокий смысл.</p>
+  <div class="grid three"><div class="glass"><h3>Правда важнее лжи</h3></div><div class="glass"><h3>Справедливость требует смелости</h3></div><div class="glass"><h3>Каждая история оставляет след</h3></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="logo">K-DRAMA | ЗА ГРАНЬЮ ПРАВДЫ</div>
+  <p>K-DRAMA: ЗА ГРАНЬЮ ПРАВДЫ — для тех, кто ищет ответы.</p>
+  <nav><a href="#school">Школа</a><a href="#detective">Детективы</a><a href="#agent">Агенты</a><a href="#psycho">Триллеры</a><a href="#about">О проекте</a></nav>
+  <small>© <span id="year"></span></small>
+  <button id="top" aria-label="Наверх">↑</button>
+</footer>
+
+<div id="modal" class="modal" hidden><div class="glass box"><button id="close" aria-label="Закрыть">✕</button><div id="mbody"></div></div></div>
+<script src="app.js"></script>
+</body>
+</html>
